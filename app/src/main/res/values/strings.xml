@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">FIcha Super Heroi</string>
+    <string name="selecione_os_poderes">Selecione os Poderes:</string>
+    <string name="vil_o">Vilão</string>
+    <string name="anti_her_i">Anti-herói</string>
+    <string name="her_i">Herói</string>
+    <string name="escolha_o_alinhamento">Escolha o Alinhamento:</string>
+    <string name="personalize_o_perfil_de">Personalize o perfil de:</string>
+    <string name="voo">Voo</string>
+    <string name="super_for_a">Super-força</string>
+    <string name="telepatia">Telepatia</string>
+    <string name="rajadas_de_energia">Rajadas de Energia</string>
+</resources>

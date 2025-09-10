@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/txtBoasVindas"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/personalize_o_perfil_de"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/escolha_o_alinhamento"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioAlinhamento"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="16dp">
+
+            <RadioButton
+                android:id="@+id/rbHeroi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/her_i"/>
+
+            <RadioButton
+                android:id="@+id/rbVilao"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/vil_o"/>
+
+            <RadioButton
+                android:id="@+id/rbAntiHeroi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/anti_her_i"/>
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/selecione_os_poderes"
+            android:layout_marginBottom="8dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="16dp">
+
+            <CheckBox
+                android:id="@+id/cbVoo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/voo"/>
+
+            <CheckBox
+                android:id="@+id/cbSuperForca"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/super_for_a"/>
+
+            <CheckBox
+                android:id="@+id/cbTelepatia"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/telepatia"/>
+
+            <CheckBox
+                android:id="@+id/cbRajadas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/rajadas_de_energia"/>
+
+            <CheckBox
+                android:id="@+id/cbSuperVelocidade"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Super-velocidade"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Escolha o Avatar:"
+            android:layout_marginBottom="8dp"/>
+
+        <ImageView
+            android:id="@+id/imgAvatar"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:src="@drawable/avatar1"
+            android:contentDescription="Avatar"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/btnGerarFicha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Gerar Ficha"/>
+
+    </LinearLayout>
+</ScrollView>
